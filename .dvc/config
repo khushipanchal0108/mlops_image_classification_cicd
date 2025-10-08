@@ -1,6 +1,4 @@
 [core]
     remote = aws
-['remote "awss3"']
-    url = s3://mlops-ci-bucket
 ['remote "aws"']
-    url = s3://mlops-ci-bucket/files/
+    url = s3://mlops-classification-cicd-bucket
