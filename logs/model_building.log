@@ -22,3 +22,10 @@
 2025-09-22 03:35:47,648 - model_building - INFO - Test Accuracy: 0.9350
 2025-09-22 03:35:48,699 - model_building - DEBUG - Model saved at model/model.pkl
 2025-09-22 03:36:02,446 - model_building - INFO - Model logged to MLflow
+2025-10-08 13:26:47,518 - model_building - DEBUG - Parameters loaded from params.yaml
+2025-10-08 13:26:47,584 - model_building - DEBUG - Loaded data from data/processed/train_features.npz
+2025-10-08 13:26:47,620 - model_building - DEBUG - Loaded data from data/processed/test_features.npz
+2025-10-08 13:26:47,623 - model_building - DEBUG - Training RandomForest with 1600 samples
+2025-10-08 13:26:48,495 - model_building - DEBUG - Training completed
+2025-10-08 13:26:48,604 - model_building - INFO - Test Accuracy: 0.9350
+2025-10-08 13:26:49,184 - model_building - DEBUG - Model saved at model/model.pkl
